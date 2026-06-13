@@ -1,0 +1,23 @@
+1. Clonar um repositório:
+git clone URL_DO_REPOSITORIO
+
+2. Entrar na pasta do projeto:
+cd nome-do-projeto
+
+3. Verificar alterações realizadas:
+git status
+
+4. Adicionar arquivos para envio:
+git add .
+
+5. Registrar alterações:
+git commit -m "Descrição da alteração"
+
+6. Enviar alterações para o GitHub:
+git push origin main
+
+7. Atualizar projeto com alterações remotas:
+git pull origin main
+
+8. Ver histórico de commits:
+git log
